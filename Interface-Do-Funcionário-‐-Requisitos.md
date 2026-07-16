@@ -67,7 +67,7 @@
 
 * RNF02 – Controle de acesso: O sistema deve restringir o cadastro de funcionários apenas a usuários que informem um código de gerente válido, e a cada reserva o sistema deve exigir código do cliente e do funcionário, numero do quarto e data da reserva.
 
-*RNF03 – Integridade dos dados: Os códigos gerados para clientes e funcionários devem ser imutáveis após a criação.
+* RNF03 – Integridade dos dados: Os códigos gerados para clientes e funcionários devem ser imutáveis após a criação.
 
 * RNF04 – Desempenho: As operações de consulta (clientes, funcionários e quartos) devem retornar resultados em caso de existência e não existência, ou status no caso dos quartos.
 
