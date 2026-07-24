@@ -1,6 +1,7 @@
 
-<img width="1541" height="667" alt="diagrama" src="https://github.com/user-attachments/assets/77112e41-a187-4393-ad3a-becf94d12257" />
 
+
+<img width="1503" height="643" alt="diagrama" src="https://github.com/user-attachments/assets/5fd0e525-7c43-4137-8933-304e8da01647" />
 
 # Classes do Sistema
 
