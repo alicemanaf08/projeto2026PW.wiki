@@ -8,10 +8,10 @@
 <img width="1611" height="828" alt="cadastrar cliente pe cod" src="https://github.com/user-attachments/assets/8886d592-18dd-4ee8-995a-1b3842af2d98" />
 
 
+<img width="1840" height="900" alt="CADASTRO CLIENTE 2" src="https://github.com/user-attachments/assets/d43cfb49-86f8-4b1f-9084-a595af1bc6a3" />
 
 
 
-<img width="1617" height="847" alt="cadast cliente" src="https://github.com/user-attachments/assets/e1a3e192-8084-429a-ba6b-33255a64be1a" />
 
 
 <img width="1620" height="860" alt="retorno cadastro cliente" src="https://github.com/user-attachments/assets/e16adadb-da5f-4973-9fc0-7e2a2ca0309a" />
@@ -60,21 +60,33 @@
 <img width="1230" height="686" alt="retorno c f" src="https://github.com/user-attachments/assets/94e6f90f-3023-4f43-85c3-3c9d87c30852" />
 
 
+<img width="1165" height="627" alt="EDITAR DADOS FUNCIONARIO" src="https://github.com/user-attachments/assets/72a344c6-bce6-4800-a971-1c4e2a85e85f" />
 
+<img width="1169" height="631" alt="EDITAR DADOS FUINCIONARIO" src="https://github.com/user-attachments/assets/79071e6a-0061-4ad6-b1e7-f9d26e38c260" />
+
+
+
+<img width="1187" height="669" alt="APAGR FUNCIONARIO" src="https://github.com/user-attachments/assets/f85fd82c-d4f6-4d61-8358-2c1f8c190358" />
 
 
 <img width="1227" height="677" alt="cons cliente" src="https://github.com/user-attachments/assets/498a87c5-b42c-4265-9928-e9ab9eb08ae3" />
 
 
 
-<img width="1233" height="679" alt="retorno c c" src="https://github.com/user-attachments/assets/4dbc5763-73ac-413d-9a3f-16c259815309" />
 
+<img width="1182" height="658" alt="CONSULTAR CLIENTE" src="https://github.com/user-attachments/assets/cd68e611-75f0-4eaa-b076-10e717f40018" />
+
+
+<img width="1178" height="666" alt="APAGAR CLIENTE" src="https://github.com/user-attachments/assets/4b8cad62-1564-4f18-9fa3-b547f382bfdf" />
 
 
 <img width="1199" height="677" alt="cons quarto" src="https://github.com/user-attachments/assets/fd3776d1-a8ee-407c-b445-219316c20a22" />
 
 
 <img width="1242" height="690" alt="retornop c q" src="https://github.com/user-attachments/assets/804c41ec-c040-4955-910e-c3abe274c81f" />
+
+<img width="1190" height="660" alt="EDITAR RESERVA" src="https://github.com/user-attachments/assets/47d9a0be-8584-4454-8bf5-9d20f5b42c19" />
+
 
 
 <img width="1216" height="688" alt="mapa andares" src="https://github.com/user-attachments/assets/3a611065-eca3-4743-885d-9bf3f32eeca2" />
