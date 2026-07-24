@@ -6,7 +6,7 @@
 ###  pessoa
 Classe base do sistema, com os atributos comuns a qualquer pessoa cadastrada: cpf, nome, data de nascimento e telefone. Todos protegidos por encapsulamento, sendo acessados por meio dos métodos get cpf(), get nome() e set nome(). Não é usada diretamente; serve apenas como origem dos dados herdados por cliente e funcionário.
 
-###endereço
+### endereço
 Representa o endereço de uma pessoa, com rua, cidade, bairro, estado e número. Foi separada em uma classe própria e ligada a pessoa por composição, pois um endereço só existe vinculado a alguém.
 
 ### cliente
