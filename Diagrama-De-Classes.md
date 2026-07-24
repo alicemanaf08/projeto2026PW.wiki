@@ -1,4 +1,5 @@
-<img width="537" height="355" alt="diagrama" src="https://github.com/user-attachments/assets/e2b97938-5542-4434-80e0-ec0c13f2f045" />
+
+<img width="1541" height="667" alt="diagrama" src="https://github.com/user-attachments/assets/77112e41-a187-4393-ad3a-becf94d12257" />
 
 
 # Classes do Sistema
@@ -57,4 +58,5 @@ Herança
 pessoa é a superclasse de cliente e funcionário, que herdam seus atributos e métodos de acesso. funcionário, por sua vez, é superclasse de gerente, formando uma herança em dois níveis: gerente herda tudo de funcionário, que herda tudo de pessoa.
 
 
-
+Polimorfismo
+As subclasses cliente e funcionário herdam dados de pessoas, possuindo papeis distintos no sistema com permissões em diferentes níveis. As ações de consultar herdadas de pessoa para cliente e funcionários concretiza o polimorfismo, o cliente tem consulta limitada e o funcionário tem total de todos os dados referentes ao quarto reservado; o mesmo pode ser observado em reserva, ação herdada de pessoa, mas com aplicação nas subclasses.
