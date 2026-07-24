@@ -10,6 +10,7 @@
 
 
 
+<img width="1375" height="757" alt="cod recuperar senha" src="https://github.com/user-attachments/assets/cbd8145a-4978-4a3b-b9f4-2d989f061479" />
 
 
 
@@ -18,7 +19,7 @@
 
 
 
-<img width="1319" height="729" alt="cliente nao encontrado" src="https://github.com/user-attachments/assets/5c7f90ee-0431-441d-a93c-c7e1698513a0" />
+<img width="1191" height="651" alt="TENTATIVA LOGIN" src="https://github.com/user-attachments/assets/8d278865-505d-4b87-badc-f30489f08676" />
 
 
 
@@ -27,9 +28,7 @@
 
 
 
-<img width="1386" height="748" alt="cadastro do cliente" src="https://github.com/user-attachments/assets/08adeca4-865c-4049-93ac-5ac28506eb39" />
-
-
+<img width="1389" height="765" alt="cadastro cliente tela cliente" src="https://github.com/user-attachments/assets/b4820228-ceaa-4ad4-a423-cc25b1263ac0" />
 
 
 
@@ -41,13 +40,15 @@
 
 
 
-<img width="1375" height="747" alt="ver dados clkinete" src="https://github.com/user-attachments/assets/04fb89d9-ab9e-4656-8d57-ca88a816da00" />
+
+
+<img width="1397" height="719" alt="exibir dados cliente" src="https://github.com/user-attachments/assets/dae0011a-3d7d-41f3-bfdf-266ce3d09883" />
 
 
 
 
+<img width="1389" height="753" alt="edição dados cliente" src="https://github.com/user-attachments/assets/65e9dd5e-6e10-422f-98b9-77a76e1fddd4" />
 
-<img width="1367" height="721" alt="edicao de dados" src="https://github.com/user-attachments/assets/fe803f26-1925-4066-969f-9d25d35983b8" />
 
 
 
@@ -65,7 +66,7 @@
 
 
 
-<img width="1400" height="772" alt="quartos" src="https://github.com/user-attachments/assets/98528854-9e12-4a99-a37e-98c8cacf7e7c" />
+<img width="1401" height="779" alt="mapa d quartos" src="https://github.com/user-attachments/assets/2ca344d3-7ffa-4bff-869e-b94407de33f4" />
 
 
 
