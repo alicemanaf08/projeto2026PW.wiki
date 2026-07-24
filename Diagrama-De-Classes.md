@@ -60,4 +60,5 @@ pessoa é a superclasse de cliente e funcionário, que herdam seus atributos e m
 
 
 Polimorfismo
-As subclasses cliente e funcionário herdam dados de pessoas, possuindo papeis distintos no sistema com permissões em diferentes níveis. As ações de consultar herdadas de pessoa para cliente e funcionários concretiza o polimorfismo, o cliente tem consulta limitada e o funcionário tem total de todos os dados referentes ao quarto reservado; o mesmo pode ser observado em reserva, ação herdada de pessoa, mas com aplicação nas subclasses.
+As subclasses cliente e funcionário herdam dados de pessoa, possuindo papéis distintos no sistema, com permissões em diferentes níveis. As ações consultar quarto() e criar reserva(), herdadas de pessoa, concretizam o polimorfismo. Na consulta: o cliente tem acesso limitado aos dados do quarto, enquanto o funcionário tem acesso total; Na reserva: o cliente reserva um quarto para si mesmo, enquanto o funcionário realiza a reserva em nome de outro hóspede. Assim, o mesmo método apresenta comportamento diferente conforme a subclasse que o executa
+
